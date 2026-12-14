@@ -3,8 +3,8 @@
   <rect x="50" y="32" width="860" height="500" fill="#F7F7F4"/>
 
   <!-- 页眉 -->
-  <rect x="60" y="42" width="168" height="30" rx="15" fill="none" stroke="#C66A45" stroke-width="1.2"/>
-  <text x="144" y="62" text-anchor="middle" font-size="13" fill="#C66A45" letter-spacing="1">百安居业务</text>
+  <rect x="60" y="42" width="168" height="30" rx="15" fill="none" stroke="#073CFC" stroke-width="1.2"/>
+  <text x="144" y="62" text-anchor="middle" font-size="13" fill="#073CFC" letter-spacing="1">百安居业务</text>
   <text x="60" y="116" font-size="30" font-weight="700" fill="#222522">家装跟单 · 全流程链路</text>
   <text x="900" y="62" text-anchor="end" font-size="13" fill="#777D78">客户分派 → 签约合同 · 全线上化</text>
   <line x1="60" y1="134" x2="900" y2="134" stroke="#E5E7E3" stroke-width="1"/>
@@ -13,7 +13,7 @@
   <!-- 阶段 1 -->
   <g>
     <rect x="58" y="196" width="140" height="88" rx="10" fill="#FFFFFF" stroke="#E5E7E3" stroke-width="1.2"/>
-    <circle cx="128" cy="214" r="12" fill="#C66A45"/>
+    <circle cx="128" cy="214" r="12" fill="#073CFC"/>
     <text x="128" y="219" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">1</text>
     <text x="128" y="246" text-anchor="middle" font-size="16" font-weight="600" fill="#222522">客户分派</text>
     <text x="128" y="270" text-anchor="middle" font-size="12" fill="#777D78">立即分单</text>
@@ -22,7 +22,7 @@
   <!-- 阶段 2 -->
   <g>
     <rect x="226" y="196" width="140" height="88" rx="10" fill="#FFFFFF" stroke="#E5E7E3" stroke-width="1.2"/>
-    <circle cx="296" cy="214" r="12" fill="#C66A45"/>
+    <circle cx="296" cy="214" r="12" fill="#073CFC"/>
     <text x="296" y="219" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">2</text>
     <text x="296" y="246" text-anchor="middle" font-size="16" font-weight="600" fill="#222522">意向沟通</text>
     <text x="296" y="270" text-anchor="middle" font-size="12" fill="#777D78">首呼跟进</text>
@@ -31,7 +31,7 @@
   <!-- 阶段 3 -->
   <g>
     <rect x="394" y="196" width="140" height="88" rx="10" fill="#FFFFFF" stroke="#E5E7E3" stroke-width="1.2"/>
-    <circle cx="464" cy="214" r="12" fill="#C66A45"/>
+    <circle cx="464" cy="214" r="12" fill="#073CFC"/>
     <text x="464" y="219" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">3</text>
     <text x="464" y="246" text-anchor="middle" font-size="16" font-weight="600" fill="#222522">上门量房</text>
     <text x="464" y="270" text-anchor="middle" font-size="12" fill="#777D78">量房签到</text>
@@ -40,7 +40,7 @@
   <!-- 阶段 4 -->
   <g>
     <rect x="562" y="196" width="140" height="88" rx="10" fill="#FFFFFF" stroke="#E5E7E3" stroke-width="1.2"/>
-    <circle cx="632" cy="214" r="12" fill="#C66A45"/>
+    <circle cx="632" cy="214" r="12" fill="#073CFC"/>
     <text x="632" y="219" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">4</text>
     <text x="632" y="246" text-anchor="middle" font-size="16" font-weight="600" fill="#222522">方案报价</text>
     <text x="632" y="270" text-anchor="middle" font-size="12" fill="#777D78">方案会审</text>
