@@ -32,7 +32,7 @@ else finishRestore();
 :root{
   --color-primary:#0F172A;      --color-on-primary:#FFFFFF;
   --color-secondary:#334155;    --color-on-secondary:#FFFFFF;
-  --color-accent:#648B76;       --color-on-accent:#FFFFFF;
+  --color-accent:#4F46E5;       --color-on-accent:#FFFFFF;
   --color-background:#FFFFFF;   --color-foreground:#020617;
   --color-card:#FFFFFF;         --color-card-foreground:#020617;
   --color-muted:#E8ECF1;        --color-muted-foreground:#475569;
@@ -40,11 +40,11 @@ else finishRestore();
   --color-divider:#E2E8F0;       /* 外层结构线 */
   --color-divider-soft:#EEF2F6;  /* 内容区内部分组线 */
   --header-shadow:0 3px 14px rgba(3,7,18,.035); /* 顶部分隔：更浅的柔和投影替代硬线 */
-  --color-accent-strong:#52735F; --color-muted-strong:#D9DEE6;
+  --color-accent-strong:#4338CA; --color-muted-strong:#D9DEE6;
   --color-indicator:#76859E;  /* 未选中图集指示条：对白卡 3.74:1，满足非文本 3:1 */
   /* 装饰色令牌：统一管理背景/氛围层色值，便于整体调强弱（色值与原硬编码一致） */
-  --deco-cta-from:#0F172A; --deco-cta-mid:#34483B; --deco-cta-to:#26372B;
-  --deco-tint-1:#EAF0EB; --deco-tint-2:#F2F5F1;
+  --deco-cta-from:#0F172A; --deco-cta-mid:#312E81; --deco-cta-to:#4C1D95;
+  --deco-tint-1:#E7EFFB; --deco-tint-2:#F1F5FF;
   --font-heading:'Inter','Noto Sans SC',sans-serif;
   --font-body:'Inter','Noto Sans SC',sans-serif;
   --radius:2px;  /* Swiss style: 直角/微圆角 */
@@ -1168,10 +1168,10 @@ section[id]::before{
 @keyframes glowBreath{0%,100%{opacity:.2;transform:scale(.96)}50%{opacity:.32;transform:scale(1.04)}}
 
 /* ---- 样式 4：案例主题色（编号 / 顶部色条 / 悬停叠色） ---- */
-#works .works-grid .card:nth-of-type(1){--card-accent:#648B76}
+#works .works-grid .card:nth-of-type(1){--card-accent:#4F46E5}
 #works .works-grid .card:nth-of-type(2){--card-accent:#B45309}
 #works .works-grid .card:nth-of-type(3){--card-accent:#15803D}
-#works .works-grid .card:nth-of-type(4){--card-accent:#648B76}
+#works .works-grid .card:nth-of-type(4){--card-accent:#4F46E5}
 #works .card .idx{color:var(--card-accent,var(--accent))}
 #works .card-visual::after{content:"";position:absolute;inset:0;background:var(--card-accent,transparent);opacity:0;mix-blend-mode:color;transition:opacity .3s ease;pointer-events:none}
 @media(hover:hover){
@@ -1212,7 +1212,7 @@ section[id]::before{
 #contact .cta-band .cta-deco i{position:absolute;display:block;border-radius:0;will-change:transform;transition:transform .3s ease-out}
 #contact .cta-band .cta-deco i:nth-child(1){top:20%;left:9%;width:calc(26px * var(--deco-scale));height:calc(40px * var(--deco-scale));background:#EF4444;transform:translate3d(calc(var(--mx)*22px),calc(var(--my)*18px),0) rotate(24deg)}
 #contact .cta-band .cta-deco i:nth-child(2){top:16%;right:12%;width:calc(40px * var(--deco-scale));height:calc(28px * var(--deco-scale));background:#FACC15;border-radius:50%;transform:translate3d(calc(var(--mx)*-18px),calc(var(--my)*20px),0) rotate(-32deg)}
-#contact .cta-band .cta-deco i:nth-child(3){bottom:18%;left:17%;width:calc(34px * var(--deco-scale));height:calc(30px * var(--deco-scale));background:#648B76;clip-path:polygon(50% 0,100% 100%,0 100%);transform:translate3d(calc(var(--mx)*26px),calc(var(--my)*-16px),0) rotate(-18deg)}
+#contact .cta-band .cta-deco i:nth-child(3){bottom:18%;left:17%;width:calc(34px * var(--deco-scale));height:calc(30px * var(--deco-scale));background:#4F46E5;clip-path:polygon(50% 0,100% 100%,0 100%);transform:translate3d(calc(var(--mx)*26px),calc(var(--my)*-16px),0) rotate(-18deg)}
 #contact .cta-band .cta-title,#contact .cta-band .cta-desc,#contact .cta-band .contact-methods{position:relative;z-index:1}
 @media(prefers-reduced-motion:reduce){
   #contact .cta-band .cta-deco::before,#contact .cta-band .cta-deco i{transition:none}
@@ -1334,10 +1334,10 @@ html[data-theme="dark"]{
   --header-shadow:0 4px 16px rgba(148,163,184,.03); /* 深底用更浅的微光而非黑影，维持分隔但不抢眼 */
   --color-primary:#E2E8F0;--color-on-primary:#080D18;
   --color-secondary:#CBD5E1;--color-on-secondary:#080D18;
-  --color-accent:#9AB9A4;--color-on-accent:#080D18;--color-accent-strong:#B4CDBB;
+  --color-accent:#818CF8;--color-on-accent:#080D18;--color-accent-strong:#A5B4FC;
   --color-indicator:#5A6B82;  /* 未选中指示条：对暗卡 #141D2C 3.11:1，满足非文本 3:1（浅色版 #76859E 为 3.74:1） */
-  --deco-tint-dark-start:#26372B;  /* 暗色 v2 卡片渐变起点；后两站复用 --color-card / --color-muted */
-  --color-surface-hover:#1F2C3F;--color-ink-hover:#B4CDBB;--color-ink-active:#9AB9A4;
+  --deco-tint-dark-start:#4C1D95;  /* 暗色 v2 卡片渐变起点；后两站复用 --color-card / --color-muted */
+  --color-surface-hover:#1F2C3F;--color-ink-hover:#A5B4FC;--color-ink-active:#818CF8;
   --color-overlay:rgba(0,0,0,.78);--color-overlay-soft:rgba(0,0,0,.55);
   --color-surface-glass:rgba(8,13,24,.92);--color-on-surface-soft:rgba(226,232,240,.7);
 }
@@ -1348,7 +1348,7 @@ html[data-theme="dark"] .hero-glow::after{animation:glowBreathDark 8s ease-in-ou
 @keyframes glowBreathDark{0%,100%{opacity:.1;transform:scale(.96)}50%{opacity:.18;transform:scale(1.04)}}
 html[data-theme="dark"] section[id]::before{color:rgba(255,255,255,.05)}
 /* 深色模式：联系色块渐变整体调暗，避免在深底上过亮突兀（仅作用于 cta-band，不影响底部通栏） */
-html[data-theme="dark"] #contact .cta-band{--deco-cta-from:#0C1322;--deco-cta-mid:#26372B;--deco-cta-to:#34483B}
+html[data-theme="dark"] #contact .cta-band{--deco-cta-from:#0C1322;--deco-cta-mid:#4C1D95;--deco-cta-to:#312E81}
 html[data-theme="dark"] #works,html[data-theme="dark"] dialog.wechat-modal{--white:#141D2C;--ink:var(--color-primary);--ink-soft:var(--color-secondary);--text:var(--color-muted-foreground);--text-muted:var(--color-secondary);--muted:#3A4A5F;--line:var(--color-border);--line-strong:#3A4A5F;--accent:var(--color-accent);--surface:var(--color-muted);--surface-2:var(--color-background);--cta-bg:var(--color-accent);--cta-hover:var(--color-accent-strong);--cta-active:var(--color-accent);--on-cta:var(--color-on-accent)}
 html[data-theme="dark"] .btn-primary,html[data-theme="dark"] .case-cta{background:var(--color-accent);color:var(--color-on-accent);border-color:var(--color-accent)}
 /* 暗版弹框 CTA：ID 级覆盖 #works .case-cta，状态值与顶部主按钮一致 */
@@ -1404,7 +1404,7 @@ html[data-theme="dark"] body{background-image:none}
 .conv-bar .conv-deco i{position:absolute;display:block;border-radius:0;transform:rotate(var(--deco-rot,0deg))}
 .conv-bar .conv-deco i:nth-child(1){--deco-rot:24deg;top:-8%;left:12%;width:6%;height:10%;background:#EF4444}
 .conv-bar .conv-deco i:nth-child(2){--deco-rot:-32deg;top:16%;right:-10%;width:9%;height:6%;background:#FACC15;border-radius:50%}
-.conv-bar .conv-deco i:nth-child(3){--deco-rot:-18deg;top:46%;left:-8%;width:11px;height:10px;background:#648B76;border-radius:0;clip-path:polygon(50% 0,100% 100%,0 100%)}
+.conv-bar .conv-deco i:nth-child(3){--deco-rot:-18deg;top:46%;left:-8%;width:11px;height:10px;background:#4F46E5;border-radius:0;clip-path:polygon(50% 0,100% 100%,0 100%)}
 @keyframes decoRibbonIn{from{opacity:0;transform:rotate(2deg) scale(.68)}to{opacity:1;transform:rotate(18deg) scale(1)}}
 @keyframes decoFlakeIn{0%{opacity:0;transform:translateY(-14px) rotate(var(--deco-rot,0deg)) scale(.45)}70%{opacity:1;transform:translateY(4px) rotate(var(--deco-rot,0deg)) scale(1.14)}100%{opacity:1;transform:translateY(0) rotate(var(--deco-rot,0deg)) scale(1)}}
 .conv-bar.is-show .conv-deco::before{animation:decoRibbonIn .52s cubic-bezier(.22,1,.36,1) both}
@@ -1483,24 +1483,24 @@ body.conv-open .enh-tools{bottom:calc(var(--conv-h,84px) + 32px)}
 
 /* ===== Portfolio V2 · warm editorial system ===== */
 :root{
-  --color-primary:#222522;--color-secondary:#454B46;--color-accent:#648B76;
+  --color-primary:#222522;--color-secondary:#454B46;--color-accent:#4F46E5;
   --color-on-accent:#FFFFFF;--color-background:#F7F7F4;--color-foreground:#222522;
-  --color-card:#FFFFFF;--color-card-foreground:#222522;--color-muted:#EAF0EB;
+  --color-card:#FFFFFF;--color-card-foreground:#222522;--color-muted:#E7EFFB;
   --color-muted-foreground:#777D78;--color-border:#E5E7E3;--color-divider:#E5E7E3;
-  --color-divider-soft:#ECEEEA;--color-accent-strong:#52735F;
-  --color-indicator:#648B76;--deco-cta-from:#34483B;--deco-cta-mid:#52735F;--deco-cta-to:#648B76;
-  --deco-tint-1:#EAF0EB;--deco-tint-2:#F2F5F1;
+  --color-divider-soft:#ECEEEA;--color-accent-strong:#4338CA;
+  --color-indicator:#4F46E5;--deco-cta-from:#312E81;--deco-cta-mid:#4338CA;--deco-cta-to:#4F46E5;
+  --deco-tint-1:#E7EFFB;--deco-tint-2:#F1F5FF;
   --font-heading:Inter,"PingFang SC","Microsoft YaHei",sans-serif;
   --font-body:Inter,"PingFang SC","Microsoft YaHei",sans-serif;
   --radius:3px;--maxw:1240px;--page-pad:clamp(22px,5.5vw,84px);
 }
 html[data-theme="dark"]{
-  --color-primary:#E9ECE8;--color-secondary:#D0D6D0;--color-accent:#9AB9A4;
+  --color-primary:#E9ECE8;--color-secondary:#D0D6D0;--color-accent:#818CF8;
   --color-on-accent:#17221B;--color-background:#171B18;--color-foreground:#EEF1EC;
   --color-card:#202621;--color-card-foreground:#EEF1EC;--color-muted:#29342C;
   --color-muted-foreground:#AAB4AA;--color-border:#354038;--color-divider:#354038;
-  --color-divider-soft:#2B342D;--color-accent-strong:#B4CDBB;
-  --color-indicator:#9AB9A4;--deco-cta-from:#26372B;--deco-cta-mid:#34483B;--deco-cta-to:#52735F;
+  --color-divider-soft:#2B342D;--color-accent-strong:#A5B4FC;
+  --color-indicator:#818CF8;--deco-cta-from:#4C1D95;--deco-cta-mid:#312E81;--deco-cta-to:#4338CA;
   --deco-tint-1:#26332A;--deco-tint-2:#202922;
 }
 body{background:var(--color-background);color:var(--color-foreground);letter-spacing:.005em}
