@@ -80,3 +80,6 @@ body{background:var(--bg);color:var(--ink)}
 .case-contact{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius-card)}
 .case-contact-link{border-radius:var(--radius-control)}
 .top-links a:focus-visible,.crumb a:focus-visible,.next a:focus-visible,.footer a:focus-visible{outline:2px solid var(--brand-accent);outline-offset:3px}
+
+/* Button shape: consistent soft corners, not pill-shaped */
+.case-contact-link{border-radius:8px!important}
