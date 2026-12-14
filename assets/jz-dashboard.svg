@@ -3,8 +3,8 @@
   <rect x="50" y="32" width="860" height="500" fill="#F7F7F4"/>
 
   <!-- 页眉 -->
-  <rect x="60" y="42" width="168" height="30" rx="15" fill="none" stroke="#C66A45" stroke-width="1.2"/>
-  <text x="144" y="62" text-anchor="middle" font-size="13" fill="#C66A45" letter-spacing="1">跟单数据看板</text>
+  <rect x="60" y="42" width="168" height="30" rx="15" fill="none" stroke="#073CFC" stroke-width="1.2"/>
+  <text x="144" y="62" text-anchor="middle" font-size="13" fill="#073CFC" letter-spacing="1">跟单数据看板</text>
   <text x="60" y="116" font-size="30" font-weight="700" fill="#222522">数据看板 · 核心指标</text>
   <text x="900" y="62" text-anchor="end" font-size="13" fill="#777D78">门店项目管理 · 团队协同</text>
   <line x1="60" y1="134" x2="900" y2="134" stroke="#E5E7E3" stroke-width="1"/>
@@ -29,9 +29,9 @@
   <g>
     <rect x="525" y="218" width="74" height="60" rx="8" fill="#F4F6F8"/>
     <circle cx="562" cy="244" r="14" fill="none" stroke="#E5E7E3" stroke-width="4"/>
-    <circle cx="562" cy="244" r="14" fill="none" stroke="#C66A45" stroke-width="4"
+    <circle cx="562" cy="244" r="14" fill="none" stroke="#073CFC" stroke-width="4"
             stroke-dasharray="67 88" stroke-linecap="round" transform="rotate(-90 562 244)"/>
-    <text x="562" y="249" text-anchor="middle" font-size="11" font-weight="700" fill="#C66A45">76%</text>
+    <text x="562" y="249" text-anchor="middle" font-size="11" font-weight="700" fill="#073CFC">76%</text>
     <text x="562" y="272" text-anchor="middle" font-size="10.5" fill="#777D78">签约转化</text>
   </g>
 
@@ -42,27 +42,27 @@
     <!-- 行 1 -->
     <text x="361" y="334" font-size="10.5" fill="#777D78">门店 A</text>
     <rect x="408" y="325" width="152" height="10" rx="5" fill="#F0F2EE"/>
-    <rect x="408" y="325" width="128" height="10" rx="5" fill="#C66A45"/>
+    <rect x="408" y="325" width="128" height="10" rx="5" fill="#073CFC"/>
     <text x="572" y="334" font-size="10" fill="#9AA29C">86</text>
     <!-- 行 2 -->
     <text x="361" y="360" font-size="10.5" fill="#777D78">门店 B</text>
     <rect x="408" y="351" width="152" height="10" rx="5" fill="#F0F2EE"/>
-    <rect x="408" y="351" width="106" height="10" rx="5" fill="#C66A45" opacity=".85"/>
+    <rect x="408" y="351" width="106" height="10" rx="5" fill="#073CFC" opacity=".85"/>
     <text x="572" y="360" font-size="10" fill="#9AA29C">71</text>
     <!-- 行 3 -->
     <text x="361" y="386" font-size="10.5" fill="#777D78">门店 C</text>
     <rect x="408" y="377" width="152" height="10" rx="5" fill="#F0F2EE"/>
-    <rect x="408" y="377" width="82" height="10" rx="5" fill="#C66A45" opacity=".7"/>
+    <rect x="408" y="377" width="82" height="10" rx="5" fill="#073CFC" opacity=".7"/>
     <text x="572" y="386" font-size="10" fill="#9AA29C">55</text>
     <!-- 行 4 -->
     <text x="361" y="412" font-size="10.5" fill="#777D78">门店 D</text>
     <rect x="408" y="403" width="152" height="10" rx="5" fill="#F0F2EE"/>
-    <rect x="408" y="403" width="64" height="10" rx="5" fill="#C66A45" opacity=".55"/>
+    <rect x="408" y="403" width="64" height="10" rx="5" fill="#073CFC" opacity=".55"/>
     <text x="572" y="412" font-size="10" fill="#9AA29C">43</text>
     <!-- 行 5 -->
     <text x="361" y="438" font-size="10.5" fill="#777D78">门店 E</text>
     <rect x="408" y="429" width="152" height="10" rx="5" fill="#F0F2EE"/>
-    <rect x="408" y="429" width="44" height="10" rx="5" fill="#C66A45" opacity=".4"/>
+    <rect x="408" y="429" width="44" height="10" rx="5" fill="#073CFC" opacity=".4"/>
     <text x="572" y="438" font-size="10" fill="#9AA29C">30</text>
   </g>
   <!-- 底部 tab bar -->
@@ -76,14 +76,14 @@
   <text x="900" y="512" text-anchor="end" font-size="10" fill="#9AA29C">* 示意数据</text>
 
   <!-- 左侧标注 -->
-  <circle cx="90" cy="244" r="4" fill="#C66A45"/>
+  <circle cx="90" cy="244" r="4" fill="#073CFC"/>
   <text x="104" y="249" font-size="14" font-weight="600" fill="#222522">核心指标</text>
   <text x="104" y="269" font-size="12" fill="#777D78">意向客户 · 销售额</text>
   <text x="104" y="287" font-size="12" fill="#777D78">签约转化率一屏总览</text>
   <path d="M226 254 C 280 254 300 246 356 246" stroke="#9AA29C" stroke-width="1" fill="none" stroke-dasharray="3 4"/>
 
   <!-- 右侧标注 -->
-  <circle cx="870" cy="360" r="4" fill="#C66A45"/>
+  <circle cx="870" cy="360" r="4" fill="#073CFC"/>
   <text x="856" y="365" text-anchor="end" font-size="14" font-weight="600" fill="#222522">门店对比</text>
   <text x="856" y="385" text-anchor="end" font-size="12" fill="#777D78">签约与转化洞察</text>
   <text x="856" y="403" text-anchor="end" font-size="12" fill="#777D78">服务项目管理与协同</text>
