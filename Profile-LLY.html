@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>刘洋 · 资深体验设计师</title>
-<meta name="description" content="刘洋，资深体验设计师。10 年体验设计：C 端产品 0-1 与增长、B 端 CRM 与家装全链路系统。">
+<title>刘洋 — 资深体验设计师｜体验策略 · 复杂系统 · 产品增长</title>
+<meta name="description" content="刘洋，资深体验设计师。近 10 年体验设计经验，聚焦体验策略、复杂业务系统与产品增长。">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230F172A'/%3E%3Ctext x='16' y='23' font-family='sans-serif' font-size='20' font-weight='700' fill='white' text-anchor='middle'%3EL%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1479,7 +1479,88 @@ body.conv-open .enh-tools{bottom:calc(var(--conv-h,84px) + 32px)}
   .conv-bar{transition:none}
   .conv-bar .conv-item:hover,.conv-bar .conv-item:focus-visible{transform:none}
 }
-</style>
+
+/* ===== Portfolio V2 · warm editorial system ===== */
+:root{
+  --color-primary:#222522;--color-secondary:#454B46;--color-accent:#648B76;
+  --color-on-accent:#FFFFFF;--color-background:#F7F7F4;--color-foreground:#222522;
+  --color-card:#FFFFFF;--color-card-foreground:#222522;--color-muted:#EAF0EB;
+  --color-muted-foreground:#777D78;--color-border:#E5E7E3;--color-divider:#E5E7E3;
+  --color-divider-soft:#ECEEEA;--color-accent-strong:#52735F;
+  --color-indicator:#648B76;--deco-cta-from:#34483B;--deco-cta-mid:#52735F;--deco-cta-to:#648B76;
+  --deco-tint-1:#EAF0EB;--deco-tint-2:#F2F5F1;
+  --font-heading:Inter,"PingFang SC","Microsoft YaHei",sans-serif;
+  --font-body:Inter,"PingFang SC","Microsoft YaHei",sans-serif;
+  --radius:3px;--maxw:1240px;--page-pad:clamp(22px,5.5vw,84px);
+}
+html[data-theme="dark"]{
+  --color-primary:#E9ECE8;--color-secondary:#D0D6D0;--color-accent:#9AB9A4;
+  --color-on-accent:#17221B;--color-background:#171B18;--color-foreground:#EEF1EC;
+  --color-card:#202621;--color-card-foreground:#EEF1EC;--color-muted:#29342C;
+  --color-muted-foreground:#AAB4AA;--color-border:#354038;--color-divider:#354038;
+  --color-divider-soft:#2B342D;--color-accent-strong:#B4CDBB;
+  --color-indicator:#9AB9A4;--deco-cta-from:#26372B;--deco-cta-mid:#34483B;--deco-cta-to:#52735F;
+  --deco-tint-1:#26332A;--deco-tint-2:#202922;
+}
+body{background:var(--color-background);color:var(--color-foreground);letter-spacing:.005em}
+header{background:color-mix(in srgb,var(--color-background) 88%,transparent);box-shadow:0 1px 0 var(--color-divider)}
+.nav{height:76px}
+.brand{font-size:17px;letter-spacing:.01em}
+.nav-links{gap:34px}
+.nav-links a{font-size:13px;letter-spacing:.04em}
+.nav-links a::after,.scroll-progress{background:var(--color-accent)}
+.hero{padding:clamp(74px,10vw,136px) 0 104px}
+.hero-grid{grid-template-columns:minmax(0,1.15fr) minmax(300px,.85fr);column-gap:clamp(36px,7vw,100px);row-gap:30px}
+.hero-glow::before{display:none}
+.tag{border:0;background:var(--deco-tint-1);color:var(--color-accent-strong);padding:8px 12px;margin-bottom:30px;font-size:11px;letter-spacing:.12em}
+.hero h1{font-size:clamp(48px,7vw,88px);line-height:1.12;letter-spacing:-.055em;font-weight:600;margin-bottom:24px}
+.hero h1 .accent,.accent{color:var(--color-accent)}
+.hero .role{font-size:clamp(18px,2vw,22px);font-weight:500;letter-spacing:.02em;margin-bottom:20px}
+.hero .intro{font-size:clamp(16px,1.5vw,19px);line-height:1.95;color:var(--color-muted-foreground);max-width:47ch}
+.avatar{width:min(100%,360px);justify-self:center}
+.avatar-inner{max-width:320px;aspect-ratio:4/4.7;margin:auto}
+.avatar-inner img{object-position:center 16%}
+@media(min-width:901px){.avatar-inner,.hero-badge{transform:translate(12px,-8px)}.hero-badge:hover,.hero-badge:focus-visible{transform:translate(12px,-8px) translateY(-2px) scale(1.02)}}
+.btn{min-height:50px;padding:0 24px;border-radius:2px;font-size:13px;letter-spacing:.025em}
+.btn-primary{background:var(--color-accent);border-color:var(--color-accent);color:#fff}
+.btn-ghost{border-color:var(--color-border);color:var(--color-primary)}
+@media(hover:hover){.btn-primary:hover{background:var(--color-accent-strong);border-color:var(--color-accent-strong)}.btn-ghost:hover{background:var(--deco-tint-1);border-color:var(--color-accent)}}
+section{padding:clamp(64px,8vw,104px) 0;scroll-margin-top:84px}
+.sec-head{gap:16px;margin-bottom:38px}
+.sec-head h2{font-size:clamp(28px,3.5vw,38px);font-weight:600;letter-spacing:-.04em}
+.sec-num,.sec-eyebrow{color:var(--color-accent);letter-spacing:.12em}
+.works{background:var(--color-background)}
+.work-tabs{gap:8px}
+.work-tab{border-radius:2px}
+.card{background:var(--color-card);border:1px solid var(--color-divider);box-shadow:none;border-radius:2px}
+.card-meta{padding:22px 24px 26px}
+.card h3{font-weight:600;letter-spacing:-.02em}
+.card .idx{color:var(--color-accent)}
+.v2-tag{background:var(--deco-tint-1);color:var(--color-accent-strong);border:0;border-radius:2px}
+.v2-grid li{border-color:var(--color-divider)}
+.v2-grid li strong{font-weight:600}
+.contact{background:var(--deco-tint-1)}
+dialog{border-radius:4px}
+:focus-visible{outline-color:var(--color-accent)}
+/* Capability strip */
+.focus-strip{padding:0 0 clamp(54px,7vw,88px)}
+.focus-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--color-divider);border-bottom:1px solid var(--color-divider)}
+.focus-item{padding:24px 28px 26px 0}
+.focus-item+.focus-item{border-left:1px solid var(--color-divider);padding-left:28px}
+.focus-no{display:block;color:var(--color-accent);font-size:11px;letter-spacing:.12em;margin-bottom:18px}
+.focus-item h2{font-size:16px;font-weight:600;margin:0 0 9px;letter-spacing:-.02em}
+.focus-item p{font-size:13px;line-height:1.8;color:var(--color-muted-foreground);margin:0;max-width:34ch}
+@media(max-width:700px){
+ .hero{padding:60px 0 68px}.hero-grid{grid-template-columns:1fr;row-gap:24px}
+ .hero-head{grid-column:1;grid-row:1}.avatar{grid-column:1;grid-row:2;justify-self:start;width:min(68%,270px)}
+ .hero-body{grid-column:1;grid-row:3}.avatar-inner{max-width:230px}
+ .hero-badge{right:-16px;bottom:-20px;width:96px}
+ .focus-grid{grid-template-columns:1fr}
+ .focus-item,.focus-item+.focus-item{padding:20px 0;border-left:0}
+ .focus-item+.focus-item{border-top:1px solid var(--color-divider)}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition-duration:.01ms!important}}
+\n</style>
 <noscript>
 <style>
 @media(max-width:600px){
@@ -1509,7 +1590,7 @@ dialog.case-detail::backdrop{display:none}
     </button>
     <ul class="nav-links" id="site-nav">
       <li class="nav-drawer-head"><button class="nav-drawer-close" type="button" aria-label="关闭导航菜单">&times;</button></li>
-      <li><a href="#about">关于</a></li>
+      <li><a href="#focus">能力</a></li>\n      <li><a href="#about">关于</a></li>
       <li><a href="#works">作品</a></li>
       <li><a href="#contact">联系</a></li>
     </ul>
@@ -1537,7 +1618,7 @@ dialog.case-detail::backdrop{display:none}
         </a>
       </figure>
       <div class="hero-body">
-        <p class="intro">10年体验设计，从电商、在线教育的 C 端增长，到跨境金融、家装的 B 端系统。好设计不喧哗，但足够准确。</p>
+        <p class="intro">近 10 年体验设计经验，横跨 C 端增长与复杂 B 端业务。擅长从业务目标、用户任务与组织协作中识别关键问题，把复杂流程转化为清晰、可持续迭代的产品体验。</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="#works">
             查看作品
@@ -1549,7 +1630,7 @@ dialog.case-detail::backdrop{display:none}
     </div>
   </section>
 
-  <!-- ABOUT -->
+  <section class="focus-strip" id="focus" aria-label="核心设计能力">\n    <div class="wrap focus-grid">\n      <article class="focus-item"><span class="focus-no">01 / STRATEGY</span><h2>业务理解与体验策略</h2><p>拆解业务目标与真实用户任务，识别关键矛盾，明确体验优先级与产品方向。</p></article>\n      <article class="focus-item"><span class="focus-no">02 / SYSTEM</span><h2>复杂系统与流程设计</h2><p>梳理跨角色、跨阶段的业务流程，建立一致的信息结构、交互规则与协作机制。</p></article>\n      <article class="focus-item"><span class="focus-no">03 / GROWTH</span><h2>产品体验与持续增长</h2><p>结合用户研究、数据反馈与实验验证，推动关键体验优化和产品持续迭代。</p></article>\n    </div>\n  </section>\n\n  <!-- ABOUT -->
   <section id="about">
     <div class="wrap">
       <div class="sec-head"><span class="sec-eyebrow">About me</span><h2>关于我</h2></div>
