@@ -1575,6 +1575,18 @@ dialog.case-detail{display:block!important;position:static;max-height:none;margi
 dialog.case-detail::backdrop{display:none}
 .case-close,.card-more{display:none!important}
 .case-detail{grid-column:1/-1}
+
+/* ===== Portfolio / case-study system alignment ===== */
+:root{--maxw:1240px;--page-pad:clamp(22px,5.5vw,84px)}
+body{background:var(--color-background);color:var(--color-foreground)}
+/* Legacy case dialogs are no longer the case-reading path; keep unopened dialogs out of document flow. */
+dialog.case-detail:not([open]){display:none!important}
+#works .card[hidden]{display:none!important}
+#works .card[data-project] .idx{color:var(--card-accent)}
+#works .card[data-project]{border-top-color:var(--card-accent)}
+#works .card:focus-visible{outline:3px solid var(--color-accent);outline-offset:4px}
+@media(max-width:600px){:root{--page-pad:20px}}
+
 </style>
 </noscript>
 </head>
@@ -1811,7 +1823,7 @@ dialog.case-detail::backdrop{display:none}
       </div>
       <div class="works-grid" id="works-grid" role="tabpanel" aria-labelledby="tab-all">
         <!-- ===== 案例 01：家装跟单系统 ===== -->
-        <a class="card" href="case-baj.html" aria-label="查看案例：家装跟单系统 · 全链路设计">
+        <a class="card" data-cat="b" data-project="baj" style="--card-accent:#073CFC" href="case-baj.html" aria-label="查看案例：家装跟单系统 · 全链路设计">
           <div class="card-visual">
             <img src="assets/ui-thumb-jz-detail.webp" width="1600" height="900" alt="家装跟单系统：5 个阶段，一套语言" loading="lazy" decoding="async">
           </div>
@@ -1886,7 +1898,7 @@ dialog.case-detail::backdrop{display:none}
           </div>
         </dialog>
         <!-- ===== 案例 02：小狸启蒙 ===== -->
-        <a class="card" href="case-xiaoli.html" aria-label="查看案例：小狸启蒙 APP · 0-1 设计">
+        <a class="card" data-cat="c" data-project="xiaoli" style="--card-accent:#FF4A2A" href="case-xiaoli.html" aria-label="查看案例：小狸启蒙 APP · 0-1 设计">
           <div class="card-visual">
             <img src="assets/ui-thumb-xl-detail.webp" width="1600" height="900" alt="小狸启蒙：家长付钱、孩子上课，两套界面" loading="lazy" decoding="async">
           </div>
@@ -1962,7 +1974,7 @@ dialog.case-detail::backdrop{display:none}
         </dialog>
 
         <!-- ===== 案例 03：掌门少儿 ===== -->
-        <a class="card" href="case-zhangmen.html" aria-label="查看案例：掌门少儿学生端 · 主页 2.0">
+        <a class="card" data-cat="c" data-project="zhangmen" style="--card-accent:#01A074" href="case-zhangmen.html" aria-label="查看案例：掌门少儿学生端 · 主页 2.0">
           <div class="card-visual">
             <img src="assets/ui-thumb-zm-detail.webp" width="1600" height="900" alt="掌门少儿主页 2.0：致命问题都堆在主页" loading="lazy" decoding="async">
           </div>
@@ -2038,7 +2050,7 @@ dialog.case-detail::backdrop{display:none}
         </dialog>
 
         <!-- ===== 案例 04：安信成 CRM ===== -->
-        <a class="card" href="case-xtransfer.html" aria-label="查看案例：安信成 CRM · 线索管理线上化">
+        <a class="card" data-cat="b" data-project="xtransfer" style="--card-accent:#041233" href="case-xtransfer.html" aria-label="查看案例：安信成 CRM · 线索管理线上化">
           <div class="card-visual">
             <img src="assets/ui-thumb-crm-detail-bright.webp" width="1600" height="900" alt="安信成 CRM：线索没存干净，谈获客是空的" loading="lazy" decoding="async">
           </div>
