@@ -1569,7 +1569,7 @@ body{background:var(--color-background);color:var(--color-foreground)}
 dialog.case-detail:not([open]){display:none!important}
 #works .card[hidden]{display:none!important}
 #works .card[data-project] .idx{color:var(--card-accent)}
-#works .card[data-project]{border-top-color:var(--card-accent)}
+#works .card[data-project] .idx::before{content:"";display:inline-block;width:7px;height:7px;margin:0 8px 1px 0;border-radius:50%;background:var(--card-accent)}
 #works .card:focus-visible{outline:3px solid var(--color-accent);outline-offset:4px}
 @media(max-width:600px){:root{--page-pad:20px}}
 </style>
