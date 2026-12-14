@@ -1562,6 +1562,16 @@ dialog{border-radius:4px}
 }
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition-duration:.01ms!important}}
 
+/* ===== Portfolio / case-study system alignment ===== */
+:root{--maxw:1240px;--page-pad:clamp(22px,5.5vw,84px)}
+body{background:var(--color-background);color:var(--color-foreground)}
+/* Legacy case dialogs are no longer the case-reading path; keep unopened dialogs out of document flow. */
+dialog.case-detail:not([open]){display:none!important}
+#works .card[hidden]{display:none!important}
+#works .card[data-project] .idx{color:var(--card-accent)}
+#works .card[data-project]{border-top-color:var(--card-accent)}
+#works .card:focus-visible{outline:3px solid var(--color-accent);outline-offset:4px}
+@media(max-width:600px){:root{--page-pad:20px}}
 </style>
 <noscript>
 <style>
@@ -1576,16 +1586,7 @@ dialog.case-detail::backdrop{display:none}
 .case-close,.card-more{display:none!important}
 .case-detail{grid-column:1/-1}
 
-/* ===== Portfolio / case-study system alignment ===== */
-:root{--maxw:1240px;--page-pad:clamp(22px,5.5vw,84px)}
-body{background:var(--color-background);color:var(--color-foreground)}
-/* Legacy case dialogs are no longer the case-reading path; keep unopened dialogs out of document flow. */
-dialog.case-detail:not([open]){display:none!important}
-#works .card[hidden]{display:none!important}
-#works .card[data-project] .idx{color:var(--card-accent)}
-#works .card[data-project]{border-top-color:var(--card-accent)}
-#works .card:focus-visible{outline:3px solid var(--color-accent);outline-offset:4px}
-@media(max-width:600px){:root{--page-pad:20px}}
+
 
 </style>
 </noscript>
