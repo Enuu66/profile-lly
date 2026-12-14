@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="50 32 860 500" font-family="-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif">
   <rect x="50" y="32" width="860" height="500" fill="#F7F7F4"/>
-  <rect x="60" y="42" width="96" height="30" rx="15" fill="none" stroke="#4F46E5" stroke-width="1.2"/>
-  <text x="108" y="62" text-anchor="middle" font-size="13" fill="#4F46E5" letter-spacing="1">设计目标</text>
+  <rect x="60" y="42" width="96" height="30" rx="15" fill="none" stroke="#3978C5" stroke-width="1.2"/>
+  <text x="108" y="62" text-anchor="middle" font-size="13" fill="#3978C5" letter-spacing="1">设计目标</text>
   <text x="60" y="116" font-size="30" font-weight="700" fill="#222522">两阶段迭代规划</text>
   <text x="900" y="62" text-anchor="end" font-size="13" fill="#777D78">MVP 思路 · 有序落地</text>
   <line x1="60" y1="134" x2="900" y2="134" stroke="#E5E7E3" stroke-width="1"/>
 
   <!-- 阶段 1 -->
   <g>
-    <rect x="60" y="160" width="150" height="150" rx="10" fill="#4F46E5"/>
+    <rect x="60" y="160" width="150" height="150" rx="10" fill="#3978C5"/>
     <text x="135" y="222" text-anchor="middle" font-size="20" font-weight="700" fill="#FFFFFF">阶段 1</text>
-    <text x="135" y="252" text-anchor="middle" font-size="14" fill="#DCEBF7">基础能力</text>
+    <text x="135" y="252" text-anchor="middle" font-size="14" fill="#E7EFFB">基础能力</text>
   </g>
   <g>
     <rect x="226" y="160" width="674" height="150" rx="10" fill="#FFFFFF" stroke="#E5E7E3" stroke-width="1.2"/>
