@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="50 32 860 500" font-family="-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif">
   <rect x="50" y="32" width="860" height="500" fill="#F7F7F4"/>
-  <rect x="60" y="42" width="96" height="30" rx="15" fill="none" stroke="#3978C5" stroke-width="1.2"/>
-  <text x="108" y="62" text-anchor="middle" font-size="13" fill="#3978C5" letter-spacing="1">线索挖掘</text>
+  <rect x="60" y="42" width="96" height="30" rx="15" fill="none" stroke="#041233" stroke-width="1.2"/>
+  <text x="108" y="62" text-anchor="middle" font-size="13" fill="#041233" letter-spacing="1">线索挖掘</text>
   <text x="60" y="116" font-size="30" font-weight="700" fill="#222522">获客工具 · 任务卡片化</text>
   <text x="900" y="62" text-anchor="end" font-size="13" fill="#777D78">Google 搜索 · 社媒 · LBS 地图</text>
   <line x1="60" y1="134" x2="900" y2="134" stroke="#E5E7E3" stroke-width="1"/>
@@ -30,12 +30,12 @@
 
   <!-- 任务卡片化 -->
   <g>
-    <rect x="400" y="246" width="180" height="134" rx="10" fill="#FFFFFF" stroke="#3978C5" stroke-width="1.4"/>
+    <rect x="400" y="246" width="180" height="134" rx="10" fill="#FFFFFF" stroke="#041233" stroke-width="1.4"/>
     <text x="490" y="286" text-anchor="middle" font-size="17" font-weight="600" fill="#222522">任务卡片</text>
     <text x="490" y="312" text-anchor="middle" font-size="12.5" fill="#777D78">挖掘结果生成任务</text>
     <text x="490" y="332" text-anchor="middle" font-size="12.5" fill="#777D78">分派 · 跟进 · 沉淀</text>
     <rect x="424" y="348" width="132" height="14" rx="7" fill="#F0F2EE"/>
-    <rect x="424" y="348" width="88" height="14" rx="7" fill="#E7EFFB"/>
+    <rect x="424" y="348" width="88" height="14" rx="7" fill="#E9EDF4"/>
   </g>
   <path d="M588 313 h26 m-6 -6 l6 6 -6 6" stroke="#9AA29C" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 
@@ -49,8 +49,8 @@
   </g>
 
   <!-- 底部带 -->
-  <rect x="60" y="440" width="840" height="56" rx="28" fill="#FFFFFF" stroke="#3978C5" stroke-width="1.2"/>
-  <circle cx="94" cy="468" r="5" fill="#3978C5"/>
+  <rect x="60" y="440" width="840" height="56" rx="28" fill="#FFFFFF" stroke="#041233" stroke-width="1.2"/>
+  <circle cx="94" cy="468" r="5" fill="#041233"/>
   <text x="480" y="474" text-anchor="middle" font-size="14" fill="#222522">从获客工具持续迭代为<tspan font-weight="600">可商业化的 AI 工具箱</tspan>，线索挖掘 → 转化全程闭环</text>
   <text x="900" y="525" text-anchor="end" font-size="10" fill="#777D78" opacity="0.9">虚拟示例 · 非真实数据</text>
 </svg>
