@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="50 32 860 500" font-family="-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif">
   <rect x="50" y="32" width="860" height="500" fill="#F7F7F4"/>
-  <rect x="60" y="42" width="96" height="30" rx="15" fill="none" stroke="#3978C5" stroke-width="1.2"/>
-  <text x="108" y="62" text-anchor="middle" font-size="13" fill="#3978C5" letter-spacing="1">业务理解</text>
+  <rect x="60" y="42" width="96" height="30" rx="15" fill="none" stroke="#041233" stroke-width="1.2"/>
+  <text x="108" y="62" text-anchor="middle" font-size="13" fill="#041233" letter-spacing="1">业务理解</text>
   <text x="60" y="116" font-size="30" font-weight="700" fill="#222522">线索生命周期 · 全流程</text>
   <text x="900" y="62" text-anchor="end" font-size="13" fill="#777D78">获客 → 管理 → 转化 → 回收</text>
   <line x1="60" y1="134" x2="900" y2="134" stroke="#E5E7E3" stroke-width="1"/>
@@ -9,7 +9,7 @@
   <!-- 四阶段 -->
   <g>
     <rect x="60" y="168" width="185" height="122" rx="10" fill="#FFFFFF" stroke="#E5E7E3" stroke-width="1.2"/>
-    <circle cx="94" cy="204" r="12" fill="#3978C5"/>
+    <circle cx="94" cy="204" r="12" fill="#041233"/>
     <text x="94" y="209" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">1</text>
     <text x="152" y="210" text-anchor="middle" font-size="17" font-weight="600" fill="#222522">获客</text>
     <text x="86" y="242" font-size="12.5" fill="#777D78">线索导入 · 渠道接入</text>
@@ -18,7 +18,7 @@
   <path d="M252 228 h20 m-5 -5 l5 5 -5 5" stroke="#9AA29C" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
   <g>
     <rect x="278" y="168" width="185" height="122" rx="10" fill="#FFFFFF" stroke="#E5E7E3" stroke-width="1.2"/>
-    <circle cx="312" cy="204" r="12" fill="#3978C5"/>
+    <circle cx="312" cy="204" r="12" fill="#041233"/>
     <text x="312" y="209" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">2</text>
     <text x="370" y="210" text-anchor="middle" font-size="17" font-weight="600" fill="#222522">管理</text>
     <text x="304" y="242" font-size="12.5" fill="#777D78">线索池 · 公海流转</text>
@@ -27,7 +27,7 @@
   <path d="M470 228 h20 m-5 -5 l5 5 -5 5" stroke="#9AA29C" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
   <g>
     <rect x="496" y="168" width="185" height="122" rx="10" fill="#FFFFFF" stroke="#E5E7E3" stroke-width="1.2"/>
-    <circle cx="530" cy="204" r="12" fill="#3978C5"/>
+    <circle cx="530" cy="204" r="12" fill="#041233"/>
     <text x="530" y="209" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">3</text>
     <text x="588" y="210" text-anchor="middle" font-size="17" font-weight="600" fill="#222522">转化</text>
     <text x="522" y="242" font-size="12.5" fill="#777D78">商机推进 · 方案报价</text>
@@ -36,7 +36,7 @@
   <path d="M688 228 h20 m-5 -5 l5 5 -5 5" stroke="#9AA29C" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
   <g>
     <rect x="714" y="168" width="185" height="122" rx="10" fill="#FFFFFF" stroke="#E5E7E3" stroke-width="1.2"/>
-    <circle cx="748" cy="204" r="12" fill="#3978C5"/>
+    <circle cx="748" cy="204" r="12" fill="#041233"/>
     <text x="748" y="209" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">4</text>
     <text x="806" y="210" text-anchor="middle" font-size="17" font-weight="600" fill="#222522">回收</text>
     <text x="740" y="242" font-size="12.5" fill="#777D78">线索流失预警</text>
