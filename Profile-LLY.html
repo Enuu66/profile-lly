@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>刘洋 · 资深体验设计师</title>
-<meta name="description" content="刘洋，资深体验设计师。10 年体验设计：C 端产品 0-1 与增长、B 端 CRM 与家装全链路系统。">
+<title>刘洋 — 资深体验设计师｜体验策略 · 复杂系统 · 产品增长</title>
+<meta name="description" content="刘洋，资深体验设计师。近 10 年体验设计经验，聚焦体验策略、复杂业务系统与产品增长。">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230F172A'/%3E%3Ctext x='16' y='23' font-family='sans-serif' font-size='20' font-weight='700' fill='white' text-anchor='middle'%3EL%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -171,6 +171,7 @@ header.scrolled .brand-avatar{width:34px;height:34px;opacity:1;margin-right:10px
 .hero h1{font-family:var(--font-heading);font-size:clamp(38px,6vw,72px);line-height:1.16;letter-spacing:var(--ls-snug);margin:0 0 20px;font-weight:700}
 .hero h1 .muted{color:var(--color-muted-foreground)}
 .hero .role{font-size:clamp(18px,2.4vw,24px);font-weight:500;color:var(--color-primary);margin:0 0 20px}
+.hero-role-note{font-size:.78em;font-weight:400;color:var(--color-muted-foreground)}
 .hero .intro{font-size:var(--fs-lg);color:var(--color-muted-foreground);max-width:52ch;margin:0 0 32px}
 .hero-actions{display:flex;gap:12px;flex-wrap:wrap}
 .btn{
@@ -1167,7 +1168,7 @@ section[id]::before{
 @keyframes glowBreath{0%,100%{opacity:.2;transform:scale(.96)}50%{opacity:.32;transform:scale(1.04)}}
 
 /* ---- 样式 4：案例主题色（编号 / 顶部色条 / 悬停叠色） ---- */
-#works .works-grid .card:nth-of-type(1){--card-accent:#2563EB}
+#works .works-grid .card:nth-of-type(1){--card-accent:#4F46E5}
 #works .works-grid .card:nth-of-type(2){--card-accent:#B45309}
 #works .works-grid .card:nth-of-type(3){--card-accent:#15803D}
 #works .works-grid .card:nth-of-type(4){--card-accent:#4F46E5}
@@ -1211,7 +1212,7 @@ section[id]::before{
 #contact .cta-band .cta-deco i{position:absolute;display:block;border-radius:0;will-change:transform;transition:transform .3s ease-out}
 #contact .cta-band .cta-deco i:nth-child(1){top:20%;left:9%;width:calc(26px * var(--deco-scale));height:calc(40px * var(--deco-scale));background:#EF4444;transform:translate3d(calc(var(--mx)*22px),calc(var(--my)*18px),0) rotate(24deg)}
 #contact .cta-band .cta-deco i:nth-child(2){top:16%;right:12%;width:calc(40px * var(--deco-scale));height:calc(28px * var(--deco-scale));background:#FACC15;border-radius:50%;transform:translate3d(calc(var(--mx)*-18px),calc(var(--my)*20px),0) rotate(-32deg)}
-#contact .cta-band .cta-deco i:nth-child(3){bottom:18%;left:17%;width:calc(34px * var(--deco-scale));height:calc(30px * var(--deco-scale));background:#2563EB;clip-path:polygon(50% 0,100% 100%,0 100%);transform:translate3d(calc(var(--mx)*26px),calc(var(--my)*-16px),0) rotate(-18deg)}
+#contact .cta-band .cta-deco i:nth-child(3){bottom:18%;left:17%;width:calc(34px * var(--deco-scale));height:calc(30px * var(--deco-scale));background:#4F46E5;clip-path:polygon(50% 0,100% 100%,0 100%);transform:translate3d(calc(var(--mx)*26px),calc(var(--my)*-16px),0) rotate(-18deg)}
 #contact .cta-band .cta-title,#contact .cta-band .cta-desc,#contact .cta-band .contact-methods{position:relative;z-index:1}
 @media(prefers-reduced-motion:reduce){
   #contact .cta-band .cta-deco::before,#contact .cta-band .cta-deco i{transition:none}
@@ -1335,7 +1336,7 @@ html[data-theme="dark"]{
   --color-secondary:#CBD5E1;--color-on-secondary:#080D18;
   --color-accent:#818CF8;--color-on-accent:#080D18;--color-accent-strong:#A5B4FC;
   --color-indicator:#5A6B82;  /* 未选中指示条：对暗卡 #141D2C 3.11:1，满足非文本 3:1（浅色版 #76859E 为 3.74:1） */
-  --deco-tint-dark-start:#102A45;  /* 暗色 v2 卡片渐变起点；后两站复用 --color-card / --color-muted */
+  --deco-tint-dark-start:#4C1D95;  /* 暗色 v2 卡片渐变起点；后两站复用 --color-card / --color-muted */
   --color-surface-hover:#1F2C3F;--color-ink-hover:#A5B4FC;--color-ink-active:#818CF8;
   --color-overlay:rgba(0,0,0,.78);--color-overlay-soft:rgba(0,0,0,.55);
   --color-surface-glass:rgba(8,13,24,.92);--color-on-surface-soft:rgba(226,232,240,.7);
@@ -1347,7 +1348,7 @@ html[data-theme="dark"] .hero-glow::after{animation:glowBreathDark 8s ease-in-ou
 @keyframes glowBreathDark{0%,100%{opacity:.1;transform:scale(.96)}50%{opacity:.18;transform:scale(1.04)}}
 html[data-theme="dark"] section[id]::before{color:rgba(255,255,255,.05)}
 /* 深色模式：联系色块渐变整体调暗，避免在深底上过亮突兀（仅作用于 cta-band，不影响底部通栏） */
-html[data-theme="dark"] #contact .cta-band{--deco-cta-from:#0C1322;--deco-cta-mid:#221E5C;--deco-cta-to:#34166B}
+html[data-theme="dark"] #contact .cta-band{--deco-cta-from:#0C1322;--deco-cta-mid:#4C1D95;--deco-cta-to:#312E81}
 html[data-theme="dark"] #works,html[data-theme="dark"] dialog.wechat-modal{--white:#141D2C;--ink:var(--color-primary);--ink-soft:var(--color-secondary);--text:var(--color-muted-foreground);--text-muted:var(--color-secondary);--muted:#3A4A5F;--line:var(--color-border);--line-strong:#3A4A5F;--accent:var(--color-accent);--surface:var(--color-muted);--surface-2:var(--color-background);--cta-bg:var(--color-accent);--cta-hover:var(--color-accent-strong);--cta-active:var(--color-accent);--on-cta:var(--color-on-accent)}
 html[data-theme="dark"] .btn-primary,html[data-theme="dark"] .case-cta{background:var(--color-accent);color:var(--color-on-accent);border-color:var(--color-accent)}
 /* 暗版弹框 CTA：ID 级覆盖 #works .case-cta，状态值与顶部主按钮一致 */
@@ -1403,7 +1404,7 @@ html[data-theme="dark"] body{background-image:none}
 .conv-bar .conv-deco i{position:absolute;display:block;border-radius:0;transform:rotate(var(--deco-rot,0deg))}
 .conv-bar .conv-deco i:nth-child(1){--deco-rot:24deg;top:-8%;left:12%;width:6%;height:10%;background:#EF4444}
 .conv-bar .conv-deco i:nth-child(2){--deco-rot:-32deg;top:16%;right:-10%;width:9%;height:6%;background:#FACC15;border-radius:50%}
-.conv-bar .conv-deco i:nth-child(3){--deco-rot:-18deg;top:46%;left:-8%;width:11px;height:10px;background:#2563EB;border-radius:0;clip-path:polygon(50% 0,100% 100%,0 100%)}
+.conv-bar .conv-deco i:nth-child(3){--deco-rot:-18deg;top:46%;left:-8%;width:11px;height:10px;background:#4F46E5;border-radius:0;clip-path:polygon(50% 0,100% 100%,0 100%)}
 @keyframes decoRibbonIn{from{opacity:0;transform:rotate(2deg) scale(.68)}to{opacity:1;transform:rotate(18deg) scale(1)}}
 @keyframes decoFlakeIn{0%{opacity:0;transform:translateY(-14px) rotate(var(--deco-rot,0deg)) scale(.45)}70%{opacity:1;transform:translateY(4px) rotate(var(--deco-rot,0deg)) scale(1.14)}100%{opacity:1;transform:translateY(0) rotate(var(--deco-rot,0deg)) scale(1)}}
 .conv-bar.is-show .conv-deco::before{animation:decoRibbonIn .52s cubic-bezier(.22,1,.36,1) both}
@@ -1479,6 +1480,127 @@ body.conv-open .enh-tools{bottom:calc(var(--conv-h,84px) + 32px)}
   .conv-bar{transition:none}
   .conv-bar .conv-item:hover,.conv-bar .conv-item:focus-visible{transform:none}
 }
+
+/* ===== Portfolio V2 · warm editorial system ===== */
+:root{
+  --color-primary:#222522;--color-secondary:#454B46;--color-accent:#4F46E5;
+  --color-on-accent:#FFFFFF;--color-background:#F7F7F4;--color-foreground:#222522;
+  --color-card:#FFFFFF;--color-card-foreground:#222522;--color-muted:#E7EFFB;
+  --color-muted-foreground:#777D78;--color-border:#E5E7E3;--color-divider:#E5E7E3;
+  --color-divider-soft:#ECEEEA;--color-accent-strong:#4338CA;
+  --color-indicator:#4F46E5;--deco-cta-from:#312E81;--deco-cta-mid:#4338CA;--deco-cta-to:#4F46E5;
+  --deco-tint-1:#E7EFFB;--deco-tint-2:#F1F5FF;
+  --font-heading:Inter,"PingFang SC","Microsoft YaHei",sans-serif;
+  --font-body:Inter,"PingFang SC","Microsoft YaHei",sans-serif;
+  --radius:3px;--maxw:1240px;--page-pad:clamp(22px,5.5vw,84px);
+}
+html[data-theme="dark"]{
+  --color-primary:#E9ECE8;--color-secondary:#D0D6D0;--color-accent:#818CF8;
+  --color-on-accent:#17221B;--color-background:#171B18;--color-foreground:#EEF1EC;
+  --color-card:#202621;--color-card-foreground:#EEF1EC;--color-muted:#29342C;
+  --color-muted-foreground:#AAB4AA;--color-border:#354038;--color-divider:#354038;
+  --color-divider-soft:#2B342D;--color-accent-strong:#A5B4FC;
+  --color-indicator:#818CF8;--deco-cta-from:#4C1D95;--deco-cta-mid:#312E81;--deco-cta-to:#4338CA;
+  --deco-tint-1:#26332A;--deco-tint-2:#202922;
+}
+body{background:var(--color-background);color:var(--color-foreground);letter-spacing:.005em}
+header{background:color-mix(in srgb,var(--color-background) 88%,transparent);box-shadow:0 1px 0 var(--color-divider)}
+.nav{height:76px}
+.brand{font-size:17px;letter-spacing:.01em}
+.nav-links{gap:34px}
+.nav-links a{font-size:13px;letter-spacing:.04em}
+.nav-links a::after,.scroll-progress{background:var(--color-accent)}
+.hero{padding:clamp(74px,10vw,136px) 0 104px}
+.hero-grid{grid-template-columns:minmax(0,1.15fr) minmax(300px,.85fr);column-gap:clamp(36px,7vw,100px);row-gap:30px}
+.hero-glow::before{display:none}
+.tag{border:0;background:var(--deco-tint-1);color:var(--color-accent-strong);padding:8px 12px;margin-bottom:30px;font-size:11px;letter-spacing:.12em}
+.hero h1{font-size:clamp(48px,7vw,88px);line-height:1.12;letter-spacing:-.055em;font-weight:600;margin-bottom:24px}
+.hero h1 .accent,.accent{color:var(--color-accent)}
+.hero .role{font-size:clamp(18px,2vw,22px);font-weight:500;letter-spacing:.02em;margin-bottom:20px}
+.hero .intro{font-size:clamp(16px,1.5vw,19px);line-height:1.95;color:var(--color-muted-foreground);max-width:47ch}
+.avatar{width:min(100%,360px);justify-self:center}
+.avatar-inner{max-width:320px;aspect-ratio:4/4.7;margin:auto}
+.avatar-inner img{object-position:center 16%}
+@media(min-width:901px){.avatar-inner,.hero-badge{transform:translate(12px,-8px)}.hero-badge:hover,.hero-badge:focus-visible{transform:translate(12px,-8px) translateY(-2px) scale(1.02)}}
+.btn{min-height:50px;padding:0 24px;border-radius:2px;font-size:13px;letter-spacing:.025em}
+.btn-primary{background:var(--color-accent);border-color:var(--color-accent);color:#fff}
+.btn-ghost{border-color:var(--color-border);color:var(--color-primary)}
+@media(hover:hover){.btn-primary:hover{background:var(--color-accent-strong);border-color:var(--color-accent-strong)}.btn-ghost:hover{background:var(--deco-tint-1);border-color:var(--color-accent)}}
+section{padding:clamp(64px,8vw,104px) 0;scroll-margin-top:84px}
+.sec-head{gap:16px;margin-bottom:38px}
+.sec-head h2{font-size:clamp(28px,3.5vw,38px);font-weight:600;letter-spacing:-.04em}
+.sec-num,.sec-eyebrow{color:var(--color-accent);letter-spacing:.12em}
+.works{background:var(--color-background)}
+.work-tabs{gap:8px}
+.work-tab{border-radius:2px}
+.card{background:var(--color-card);border:1px solid var(--color-divider);box-shadow:none;border-radius:2px}
+.card-meta{padding:22px 24px 26px}
+.card h3{font-weight:600;letter-spacing:-.02em}
+.card .idx{color:var(--color-accent)}
+.v2-tag{background:var(--deco-tint-1);color:var(--color-accent-strong);border:0;border-radius:2px}
+.v2-grid li{border-color:var(--color-divider)}
+.v2-grid li strong{font-weight:600}
+.contact{background:var(--deco-tint-1)}
+dialog{border-radius:4px}
+:focus-visible{outline-color:var(--color-accent)}
+/* Capability strip */
+.focus-strip{padding:0 0 clamp(54px,7vw,88px)}
+.focus-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--color-divider);border-bottom:1px solid var(--color-divider)}
+.focus-item{padding:24px 28px 26px 0}
+.focus-item+.focus-item{border-left:1px solid var(--color-divider);padding-left:28px}
+.focus-no{display:block;color:var(--color-accent);font-size:11px;letter-spacing:.12em;margin-bottom:18px}
+.focus-item h2{font-size:16px;font-weight:600;margin:0 0 9px;letter-spacing:-.02em}
+.focus-item p{font-size:13px;line-height:1.8;color:var(--color-muted-foreground);margin:0;max-width:34ch}
+@media(max-width:700px){
+ .hero{padding:60px 0 68px}.hero-grid{grid-template-columns:1fr;row-gap:24px}
+ .hero-head{grid-column:1;grid-row:1}.avatar{grid-column:1;grid-row:2;justify-self:start;width:min(68%,270px)}
+ .hero-body{grid-column:1;grid-row:3}.avatar-inner{max-width:230px}
+ .hero-badge{right:-16px;bottom:-20px;width:96px}
+ .focus-grid{grid-template-columns:1fr}
+ .focus-item,.focus-item+.focus-item{padding:20px 0;border-left:0}
+ .focus-item+.focus-item{border-top:1px solid var(--color-divider)}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition-duration:.01ms!important}}
+
+/* ===== Portfolio / case-study system alignment ===== */
+:root{--maxw:1240px;--page-pad:clamp(22px,5.5vw,84px)}
+body{background:var(--color-background);color:var(--color-foreground)}
+/* Legacy case dialogs are no longer the case-reading path; keep unopened dialogs out of document flow. */
+dialog.case-detail:not([open]){display:none!important}
+#works .card[hidden]{display:none!important}
+#works .card[data-project] .idx{color:var(--card-accent)}
+#works .card[data-project] .idx::before{content:"";display:inline-block;width:7px;height:7px;margin:0 8px 1px 0;border-radius:50%;background:var(--card-accent)}
+#works .card:focus-visible{outline:3px solid var(--color-accent);outline-offset:4px}
+@media(max-width:600px){:root{--page-pad:20px}}
+
+/* ===== Unified visual system / 2026-12 ===== */
+:root{
+  --color-primary:#222522;--color-on-primary:#FFFFFF;
+  --color-secondary:#555D57;--color-on-secondary:#FFFFFF;
+  --color-accent:#4F46E5;--color-on-accent:#FFFFFF;
+  --color-background:#F7F7F4;--color-foreground:#222522;
+  --color-card:#FFFFFF;--color-card-foreground:#222522;
+  --color-muted:#E5E7E3;--color-muted-foreground:#777D78;
+  --color-border:#E5E7E3;--color-divider:#E5E7E3;--color-divider-soft:#ECEEEA;
+  --color-accent-strong:#4338CA;
+  --deco-cta-from:#4F46E5;--deco-cta-mid:#4F46E5;--deco-cta-to:#4338CA;
+  --deco-tint-1:#EEF0FF;--deco-tint-2:#F4F5FF;
+  --radius:6px;--radius-sm:4px;--radius-md:8px;--radius-card:12px;
+  --radius-sheet:12px;--radius-pill:999px;
+}
+body{background:var(--color-background);color:var(--color-foreground)}
+header{background:rgba(247,247,244,.94);border-bottom:1px solid var(--color-divider);box-shadow:0 1px 0 rgba(34,37,34,.025)}
+.btn,.case-contact-link{border-radius:var(--radius)}
+.nav-toggle{border-radius:var(--radius)}
+.work-tab,.v2-tag,.tag{border-radius:var(--radius-pill)}
+.card{border:1px solid var(--color-divider);border-radius:var(--radius-card);overflow:hidden;box-shadow:0 2px 10px rgba(34,37,34,.035)}
+.card img,.card-media img,.card-visual img{border-radius:0}
+.card-meta{background:var(--color-card)}
+.dialog,.case-detail,dialog{border-radius:var(--radius-card)}
+.v2-grid li,.focus-grid,.focus-item{border-color:var(--color-divider)}
+.contact{background:#EEF0FF}
+:focus-visible{outline:2px solid var(--color-accent);outline-offset:3px}
+
 </style>
 <noscript>
 <style>
@@ -1492,6 +1614,9 @@ dialog.case-detail{display:block!important;position:static;max-height:none;margi
 dialog.case-detail::backdrop{display:none}
 .case-close,.card-more{display:none!important}
 .case-detail{grid-column:1/-1}
+
+
+
 </style>
 </noscript>
 </head>
@@ -1509,6 +1634,7 @@ dialog.case-detail::backdrop{display:none}
     </button>
     <ul class="nav-links" id="site-nav">
       <li class="nav-drawer-head"><button class="nav-drawer-close" type="button" aria-label="关闭导航菜单">&times;</button></li>
+      <li><a href="#focus">能力</a></li>
       <li><a href="#about">关于</a></li>
       <li><a href="#works">作品</a></li>
       <li><a href="#contact">联系</a></li>
@@ -1523,9 +1649,9 @@ dialog.case-detail::backdrop{display:none}
     <div class="hero-glow" aria-hidden="true"></div>
     <div class="wrap hero-grid">
       <div class="hero-head">
-        <span class="tag">0-1规划/体验升级 · B端系统/C端增长</span>
+        <span class="tag">体验策略 · 复杂业务系统 · 产品增长</span>
         <h1>你好，我是<br>刘<span class="accent">洋</span></h1>
-        <p class="role">资深体验设计师</p>
+        <p class="role">资深体验设计师 <span class="hero-role-note">｜连接业务目标与产品体验</span></p>
       </div>
       <figure class="avatar">
         <div class="avatar-inner">
@@ -1537,15 +1663,23 @@ dialog.case-detail::backdrop{display:none}
         </a>
       </figure>
       <div class="hero-body">
-        <p class="intro">10年体验设计，从电商、在线教育的 C 端增长，到跨境金融、家装的 B 端系统。好设计不喧哗，但足够准确。</p>
+        <p class="intro">近 10 年体验设计经验，覆盖 C 端产品增长与复杂 B 端系统。以业务目标为起点，结合用户任务与团队协作，梳理关键问题、制定体验策略，并推动产品方案落地与持续迭代。</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="#works">
-            查看作品
+            查看项目案例
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>
-          <a class="btn btn-ghost" href="#contact">联系我</a>
+          <a class="btn btn-ghost" href="#contact">求职与合作交流</a>
         </div>
       </div>
+    </div>
+  </section>
+
+  <section class="focus-strip" id="focus" aria-label="核心设计能力">
+    <div class="wrap focus-grid">
+      <article class="focus-item"><span class="focus-no">01 / STRATEGY</span><h2>业务理解与体验策略</h2><p>拆解业务目标与真实用户任务，识别关键矛盾，明确体验优先级与产品方向。</p></article>
+      <article class="focus-item"><span class="focus-no">02 / SYSTEM</span><h2>复杂系统与流程设计</h2><p>梳理跨角色、跨阶段的业务流程，建立一致的信息结构、交互规则与协作机制。</p></article>
+      <article class="focus-item"><span class="focus-no">03 / GROWTH</span><h2>产品体验与持续增长</h2><p>结合用户研究、数据反馈与实验验证，推动关键体验优化和产品持续迭代。</p></article>
     </div>
   </section>
 
@@ -1719,7 +1853,7 @@ dialog.case-detail::backdrop{display:none}
       </div>
       <div class="works-grid" id="works-grid" role="tabpanel" aria-labelledby="tab-all">
         <!-- ===== 案例 01：家装跟单系统 ===== -->
-        <a class="card" href="#case-1" data-cat="b" aria-haspopup="dialog" aria-controls="case-1" aria-label="查看案例：家装跟单系统 · 全链路设计">
+        <a class="card" data-cat="b" data-project="baj" style="--card-accent:#073CFC" href="case-baj.html" aria-label="查看案例：家装跟单系统 · 全链路设计">
           <div class="card-visual">
             <img src="assets/ui-thumb-jz-detail.webp" width="1600" height="900" alt="家装跟单系统：5 个阶段，一套语言" loading="lazy" decoding="async">
           </div>
@@ -1794,7 +1928,7 @@ dialog.case-detail::backdrop{display:none}
           </div>
         </dialog>
         <!-- ===== 案例 02：小狸启蒙 ===== -->
-        <a class="card" href="#case-2" data-cat="c" aria-haspopup="dialog" aria-controls="case-2" aria-label="查看案例：小狸启蒙 APP · 0-1 设计">
+        <a class="card" data-cat="c" data-project="xiaoli" style="--card-accent:#FF4A2A" href="case-xiaoli.html" aria-label="查看案例：小狸启蒙 APP · 0-1 设计">
           <div class="card-visual">
             <img src="assets/ui-thumb-xl-detail.webp" width="1600" height="900" alt="小狸启蒙：家长付钱、孩子上课，两套界面" loading="lazy" decoding="async">
           </div>
@@ -1870,7 +2004,7 @@ dialog.case-detail::backdrop{display:none}
         </dialog>
 
         <!-- ===== 案例 03：掌门少儿 ===== -->
-        <a class="card" href="#case-3" data-cat="c" aria-haspopup="dialog" aria-controls="case-3" aria-label="查看案例：掌门少儿学生端 · 主页 2.0">
+        <a class="card" data-cat="c" data-project="zhangmen" style="--card-accent:#01A074" href="case-zhangmen.html" aria-label="查看案例：掌门少儿学生端 · 主页 2.0">
           <div class="card-visual">
             <img src="assets/ui-thumb-zm-detail.webp" width="1600" height="900" alt="掌门少儿主页 2.0：致命问题都堆在主页" loading="lazy" decoding="async">
           </div>
@@ -1946,7 +2080,7 @@ dialog.case-detail::backdrop{display:none}
         </dialog>
 
         <!-- ===== 案例 04：安信成 CRM ===== -->
-        <a class="card" href="#case-4" data-cat="b" aria-haspopup="dialog" aria-controls="case-4" aria-label="查看案例：安信成 CRM 线索管理线上化">
+        <a class="card" data-cat="b" data-project="xtransfer" style="--card-accent:#041233" href="case-xtransfer.html" aria-label="查看案例：安信成 CRM · 线索管理线上化">
           <div class="card-visual">
             <img src="assets/ui-thumb-crm-detail-bright.webp" width="1600" height="900" alt="安信成 CRM：线索没存干净，谈获客是空的" loading="lazy" decoding="async">
           </div>
@@ -2029,7 +2163,7 @@ dialog.case-detail::backdrop{display:none}
   <section id="contact" class="contact">
     <div class="wrap">
       <div class="sec-head"><span class="sec-eyebrow">GET IN TOUCH</span><h2>联系我</h2></div>
-      <p>期待加入您的团队</p>
+      <p>期待与您交流设计机会与合作项目</p>
       <div class="contact-methods">
         <a class="contact-method" href="tel:15962213541" aria-label="电话 15962213541">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
@@ -3070,3 +3204,6 @@ dialog.case-detail::backdrop{display:none}
 </script>
 </body>
 </html>
+
+/* Button shape: consistent soft corners, not pill-shaped */
+.btn,.case-contact-link{border-radius:8px!important}
