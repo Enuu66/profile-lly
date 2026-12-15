@@ -83,3 +83,11 @@ body{background:var(--bg);color:var(--ink)}
 
 /* Button shape: consistent soft corners, not pill-shaped */
 .case-contact-link{border-radius:8px!important}
+
+/* 掌门少儿真实案例：Figma 原始画板纵向单张展示 */
+body[data-project="zhangmen"] .case-visual-stack{display:flex;flex-direction:column;gap:28px;margin-top:28px}
+body[data-project="zhangmen"] .case-visual-stack .shot{width:100%;padding:12px;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+body[data-project="zhangmen"] .case-visual-stack .shot img{display:block;width:100%;height:auto;max-width:none;object-fit:contain;border-radius:4px}
+body[data-project="zhangmen"] .case-visual-stack .shot figcaption{padding:12px 4px 2px;color:var(--muted);font-size:12px;letter-spacing:.04em}
+body[data-project="zhangmen"] .case-visual-section{padding-top:54px}
+@media(max-width:680px){body[data-project="zhangmen"] .case-visual-stack{gap:18px}body[data-project="zhangmen"] .case-visual-stack .shot{padding:6px}}
